@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --canopy-cream: #EBE6D3;
+  --canopy-brown: #6D4C3D;
+  --canopy-dark: #4A3728;
+  --canopy-green: #2D4F1E;
+}
+
+body {
+  background-color: #1a1a1a; /* Dark background behind the "phone" frame */
+  margin: 0;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+/* Custom Pixel Classes */
+.font-pixel {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.pixel-border {
+  border: 4px solid var(--canopy-brown);
+  box-shadow: 4px 4px 0px rgba(0,0,0,0.1);
+}
+
+.btn-brown {
+  background-color: var(--canopy-brown);
+  color: var(--canopy-cream);
+  border-bottom: 4px solid rgba(0,0,0,0.3);
+  border-right: 4px solid rgba(0,0,0,0.3);
+  transition: all 0.1s;
+}
+
+.btn-brown:active {
+  border-bottom: 0;
+  border-right: 0;
+  transform: translate(2px, 2px);
+}
+
+/* Grass Footer Animation */
+.grass-container {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 50px;
+  display: flex;
+  pointer-events: none;
+}
